@@ -1,4 +1,4 @@
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 · genre: Editorial · macrostructure: Ecosystem Index / Index-First · theme: ChouLegal Ink & Brass · enrichment: none · nav: N6 · footer: Ft1 · contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · mobile: pass (34, 49–57) · icons: pass (30) · design-system: design.md · designed-as-app */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 · genre: Editorial · macrostructure: Ecosystem Index / Index-First · theme: 台灣數位法治與AI教育推廣協會專案團隊（籌備中） Ink & Brass · enrichment: none · nav: N6 · footer: Ft1 · contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · mobile: pass (34, 49–57) · icons: pass (30) · design-system: design.md · designed-as-app */
 :root {
   color-scheme: light;
   --paper: oklch(97.4% 0.012 82);
@@ -67,7 +67,7 @@ body[data-platform="public"] { --domain-marker: var(--domain-public); }
 body[data-platform="criminal"] { --domain-marker: var(--domain-criminal); }
 body[data-platform="hub"] { --domain-marker: var(--brass-dark); }
 
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 · genre: Editorial · macrostructure: Ecosystem Index / Index-First · theme: ChouLegal Ink & Brass · enrichment: none · nav: N6 · footer: Ft1 · contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · mobile: pass (34, 49–57) · icons: pass (30) · design-system: design.md · designed-as-app */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 · genre: Editorial · macrostructure: Ecosystem Index / Index-First · theme: 台灣數位法治與AI教育推廣協會專案團隊（籌備中） Ink & Brass · enrichment: none · nav: N6 · footer: Ft1 · contrast: pass (40–41) · slop: pass (42–45) · honest: pass (46) · chrome: pass (47) · tokens: pass (48) · responsive: pass (49) · mobile: pass (34, 49–57) · icons: pass (30) · design-system: design.md · designed-as-app */
 *,
 *::before,
 *::after {
